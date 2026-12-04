@@ -1,0 +1,10 @@
+dictionary:
+  n_cols: 20
+  n_rows: 10
+experiment:
+  seed: 42
+signal:
+  coherence_strength: 0.3
+  n_samples: 100
+  snr_db: 20
+  sparsity: 3

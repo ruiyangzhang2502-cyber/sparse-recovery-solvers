@@ -1,0 +1,18 @@
+# * base
+
+experiment:
+  seed: 42
+
+split:
+  ratios: [0.7, 0.15, 0.15]
+  seed: 123
+
+dictionary:
+  n_rows: 10
+  n_cols: 20
+
+signal:
+  n_samples: 100
+  sparsity: 3
+  snr_db: 20
+  coherence_strength: 0.3

@@ -1,0 +1,7 @@
+# * ADMM 配置
+
+admm:
+  lambda_: 0.1
+  rho: 1.0
+  max_iter: 700
+  tol: 1.0e-6

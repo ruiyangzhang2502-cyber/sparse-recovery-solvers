@@ -1,0 +1,11 @@
+name: SURF2026
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - matplotlib
+  - numpy
+  - pyyaml
+  - ipykernel
+  - pytest
+  # PyTorch, 见 README

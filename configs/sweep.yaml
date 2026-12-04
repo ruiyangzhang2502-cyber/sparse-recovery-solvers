@@ -1,0 +1,5 @@
+# * sweep 参数网络
+
+sweep:
+  sparsity: [3, 5, 8]
+  snr_db: [10, 20]

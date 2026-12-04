@@ -1,0 +1,7 @@
+# * FISTA 配置
+
+fista:
+  lambda_: 0.1
+  t: 1.0
+  max_iter: 700
+  tol: 1.0e-6     # 收敛阈值
